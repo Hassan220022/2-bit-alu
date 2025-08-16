@@ -1,2 +1,16 @@
 # Requirements for 2-bit ALU Simulator
 # Basic Python packages for the simulator and visualizer
+
+# Core dependencies
+tkinter  # Usually comes with Python, but listed for clarity
+numpy    # For numerical operations (referenced in README)
+
+# Documentation conversion dependencies
+markdown     # For markdown processing
+weasyprint   # For HTML to PDF conversion
+pandoc       # For markdown to PDF conversion (system dependency)
+
+# Development dependencies
+pytest       # For unit testing
+black        # For code formatting
+flake8       # For linting
